@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Anuavids — Mind & Body</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body { background: #23262e; color: #efe9d9; font-family: 'Segoe Print', 'Comic Sans MS', cursive; padding: 24px 16px 60px; max-width: 560px; margin: 0 auto; }
+  .logo { text-align: center; margin: 18px 0 6px; }
+  .logo .a { display: inline-block; font-size: 64px; font-weight: bold; color: #efe9d9; border: 5px solid #cf3226; border-radius: 50%; width: 96px; height: 96px; line-height: 88px; transform: rotate(-4deg); }
+  h1 { text-align: center; font-size: 26px; margin: 12px 0 4px; }
+  .sub { text-align: center; color: #9aa0ae; font-size: 15px; margin-bottom: 22px; }
+
+  .tabs { display: flex; gap: 10px; margin-bottom: 22px; }
+  .tab { flex: 1; text-align: center; padding: 14px 0; border-radius: 14px; border: 3px solid #3a3f4c; background: #2e323d; color: #9aa0ae; font-family: inherit; font-weight: bold; font-size: 18px; cursor: pointer; }
+  .tab.active { border-color: #cf3226; color: #efe9d9; }
+
+  .section { display: none; }
+  .section.active { display: block; }
+  h2 { font-size: 20px; margin: 22px 0 10px; }
+  h2 .red { color: #cf3226; }
+
+  .card { background: #2e323d; border: 3px solid #3a3f4c; border-radius: 16px; padding: 18px; margin-bottom: 14px; }
+  .card h3 { font-size: 19px; margin-bottom: 2px; }
+  .card .meta { color: #9aa0ae; font-size: 14px; margin-bottom: 10px; }
+  .card .seen { color: #8a8f9c; font-size: 13px; margin-bottom: 12px; font-style: italic; }
+  .btn { display: block; text-align: center; background: #cf3226; color: #fff; text-decoration: none; font-weight: bold; font-size: 17px; padding: 13px; border-radius: 12px; }
+  .btn:active { transform: scale(0.98); }
+  .btn.ghost { background: transparent; border: 3px solid #cf3226; color: #efe9d9; }
+  .free { color: #9aa0ae; text-align: center; font-size: 12px; margin-top: 8px; }
+
+  table { width: 100%; border-collapse: collapse; font-size: 14px; }
+  th, td { border: 2px solid #3a3f4c; padding: 8px 6px; text-align: left; }
+  th { color: #cf3226; }
+  td .day, td:first-child { font-weight: bold; }
+
+  details { background: #2e323d; border: 3px solid #3a3f4c; border-radius: 14px; margin-bottom: 10px; padding: 12px 16px; }
+  summary { font-weight: bold; font-size: 16px; cursor: pointer; }
+  details ul { margin: 10px 0 4px 20px; color: #c9cdd6; font-size: 14px; line-height: 1.7; }
+  .tip { color: #9aa0ae; font-size: 13px; margin: 10px 0 18px; line-height: 1.5; }
+
+  .gear { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+  .gear .card { margin-bottom: 0; padding: 14px; }
+  .gear h3 { font-size: 16px; }
+  .gear .btn { font-size: 14px; padding: 10px; margin-top: 8px; }
+
+  .disclosure { margin-top: 34px; color: #8a8f9c; font-size: 12px; text-align: center; line-height: 1.5; }
+</style>
+</head>
+<body>
+  <div class="logo"><span class="a">A</span></div>
+  <h1>Anuavids</h1>
+  <p class="sub">Train the body. Feed the mind.</p>
+
+  <div class="tabs">
+    <button class="tab active" data-s="mind">🧠 MIND</button>
+    <button class="tab" data-s="body">💪 BODY</button>
+  </div>
+
+  <!-- ===================== MIND ===================== -->
+  <div class="section active" id="mind">
+    <div class="card">
+      <h3>Every story from our videos</h3>
+      <div class="meta">Hear the full audiobooks free with a 30-day Audible trial.</div>
+      <a class="btn" href="AUDIBLE_TRIAL_LINK_HERE" rel="nofollow sponsored">🎧 Start your free Audible trial</a>
+      <div class="free">30 days free · cancel anytime</div>
+    </div>
+
+    <h2>The <span class="red">Library</span></h2>
+    <div id="books"></div>
+
+    <h2>Mind <span class="red">Fuel</span></h2>
+    <div class="gear">
+      <div class="card">
+        <h3>Omega-3 fish oil</h3>
+        <div class="meta">The best-evidenced brain supplement</div>
+        <a class="btn" href="https://amzn.to/4f9J2fx" rel="nofollow sponsored">Shop</a>
+      </div>
+      <div class="card">
+        <h3>Vitamin D3</h3>
+        <div class="meta">The NHS recommends it — most of the UK runs low</div>
+        <a class="btn" href="https://amzn.to/3TJfZa4" rel="nofollow sponsored">Shop</a>
+      </div>
+      <div class="card">
+        <h3>Magnesium glycinate</h3>
+        <div class="meta">Deeper sleep — the real brain upgrade</div>
+        <a class="btn" href="https://amzn.to/3RN6E0t" rel="nofollow sponsored">Shop</a>
+      </div>
+    </div>
+    <p class="tip">Supplements support a healthy brain — they don't replace sleep, movement or reading. Not medical advice.</p>
+    <!-- more mind stuff coming: courses, book lists, etc. -->
+  </div>
+
+  <!-- ===================== BODY ===================== -->
+  <div class="section" id="body">
+    <h2>The <span class="red">Starter Split</span> — your week</h2>
+    <div class="card">
+      <table>
+        <tr><th>Day</th><th>Session</th></tr>
+        <tr><td>Mon</td><td>PUSH — chest · shoulders · triceps</td></tr>
+        <tr><td>Tue</td><td>Walk 8–10k steps</td></tr>
+        <tr><td>Wed</td><td>PULL — back · biceps</td></tr>
+        <tr><td>Thu</td><td>Walk 8–10k steps</td></tr>
+        <tr><td>Fri</td><td>LEGS — quads · hams · core</td></tr>
+        <tr><td>Sat</td><td>Walk + stretch</td></tr>
+        <tr><td>Sun</td><td>Full rest</td></tr>
+      </table>
+    </div>
+
+    <details>
+      <summary>PUSH day</summary>
+      <ul>
+        <li>Bench press (or push-ups) — 3×8–10</li>
+        <li>Overhead dumbbell press — 3×10</li>
+        <li>Incline dumbbell press — 3×10</li>
+        <li>Lateral raises — 3×12–15</li>
+        <li>Triceps rope pushdown — 3×12</li>
+      </ul>
+    </details>
+    <details>
+      <summary>PULL day</summary>
+      <ul>
+        <li>Lat pulldown (or assisted pull-ups) — 3×8–10</li>
+        <li>Seated cable row — 3×10</li>
+        <li>Face pulls — 3×12–15</li>
+        <li>Dumbbell curls — 3×10–12</li>
+        <li>Hammer curls — 2×12</li>
+      </ul>
+    </details>
+    <details>
+      <summary>LEGS day</summary>
+      <ul>
+        <li>Squat (goblet to start) — 3×8–10</li>
+        <li>Romanian deadlift — 3×10</li>
+        <li>Leg press — 3×10</li>
+        <li>Walking lunges — 2×12 each leg</li>
+        <li>Calf raises — 3×15</li>
+        <li>Plank — 3×45s</li>
+      </ul>
+    </details>
+    <p class="tip">Rule of the game: <b>progressive overload</b> — add a rep or a little weight every week. Protein ≈ 1.6–2.2g per kg bodyweight. Creatine: 5g daily, any time. Not medical advice — check with a professional if unsure.</p>
+
+    <h2>The <span class="red">Kit</span></h2>
+    <div class="gear">
+      <div class="card">
+        <h3>Gym tees (multipack)</h3>
+        <a class="btn" href="https://amzn.to/4pDnkEb" rel="nofollow sponsored">Shop</a>
+      </div>
+      <div class="card">
+        <h3>Gym shorts (2-pack)</h3>
+        <a class="btn" href="https://amzn.to/3THxtDO" rel="nofollow sponsored">Shop</a>
+      </div>
+      <div class="card">
+        <h3>Training shoes</h3>
+        <a class="btn" href="https://amzn.to/4wIAJ06" rel="nofollow sponsored">Shop</a>
+      </div>
+      <div class="card">
+        <h3>Whey protein</h3>
+        <a class="btn" href="https://amzn.to/4b4n4Iq" rel="nofollow sponsored">Shop</a>
+      </div>
+      <div class="card">
+        <h3>Creatine monohydrate</h3>
+        <a class="btn" href="https://amzn.to/4hiFUPJ" rel="nofollow sponsored">Shop</a>
+      </div>
+      <div class="card">
+        <h3>Shaker bottle</h3>
+        <a class="btn" href="https://amzn.to/4psaWXF" rel="nofollow sponsored">Shop</a>
+      </div>
+      <div class="card">
+        <h3>Gym bag</h3>
+        <a class="btn" href="https://amzn.to/4fbmATj" rel="nofollow sponsored">Shop</a>
+      </div>
+    </div>
+  </div>
+
+  <p class="disclosure">
+    Links are affiliate links — we earn from qualifying purchases and signups, at no cost to you.
+    Audible trials are free for 30 days and can be cancelled anytime.
+  </p>
+
+<script>
+  const BOOKS = [
+    {
+      title: "The Odyssey",
+      author: "Homer (c. 8th century BC)",
+      seen: "As seen in: the 10-year trip home",
+      link: "AMZN_LINK_HERE"
+    },
+    {
+      title: "The Tell-Tale Heart",
+      author: "Edgar Allan Poe (1843)",
+      seen: "As seen in: the heartbeat under the floorboards",
+      link: "AMZN_LINK_HERE"
+    },
+    // add each new story here: { title, author, seen, link }
+  ];
+
+  document.getElementById('books').innerHTML = BOOKS.map(b => `
+    <div class="card">
+      <h3>${b.title}</h3>
+      <div class="meta">${b.author}</div>
+      <div class="seen">${b.seen}</div>
+      <a class="btn ghost" href="${b.link}" rel="nofollow sponsored">🎧 Hear it free on Audible</a>
+    </div>`).join('');
+
+  document.querySelectorAll('.tab').forEach(t => t.addEventListener('click', () => {
+    document.querySelectorAll('.tab').forEach(x => x.classList.remove('active'));
+    document.querySelectorAll('.section').forEach(x => x.classList.remove('active'));
+    t.classList.add('active');
+    document.getElementById(t.dataset.s).classList.add('active');
+  }));
+</script>
+</body>
+</html>
