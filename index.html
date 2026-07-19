@@ -61,14 +61,48 @@
   <!-- ===================== MIND ===================== -->
   <div class="section active" id="mind">
     <div class="card">
-      <h3>Every story from our videos</h3>
-      <div class="meta">Hear the full audiobooks free with a 30-day Audible trial.</div>
+      <h3>Calm is trainable</h3>
+      <div class="meta">The best stoicism &amp; meditation audiobooks — free with a 30-day Audible trial.</div>
       <a class="btn" href="AUDIBLE_TRIAL_LINK_HERE" rel="nofollow sponsored">🎧 Start your free Audible trial</a>
       <div class="free">30 days free · cancel anytime</div>
     </div>
 
-    <h2>The <span class="red">Library</span></h2>
-    <div id="books"></div>
+    <h2>The <span class="red">Quiet Ten</span> — 10 minutes a day</h2>
+    <div class="card">
+      <table>
+        <tr><th>When</th><th>Practice</th></tr>
+        <tr><td>Morning</td><td>2 min box breathing — in 4, hold 4, out 4, hold 4</td></tr>
+        <tr><td>Morning</td><td>5 min sit — count breaths 1 to 10, start over. That's it.</td></tr>
+        <tr><td>Night</td><td>3 min journal — one line: "what was in my control today?"</td></tr>
+      </table>
+    </div>
+    <p class="tip">Same rule as the gym: small, daily, boring — that's what works. Miss a day? Restart quietly.</p>
+
+    <h2>The <span class="red">Stoic Shelf</span></h2>
+    <div class="card">
+      <h3>Meditations</h3>
+      <div class="meta">Marcus Aurelius — a Roman emperor's private notes to himself</div>
+      <div class="seen">Where every stoic starts.</div>
+      <a class="btn ghost" href="https://amzn.to/4vyxuHv" rel="nofollow sponsored">🎧 Listen on Audible</a>
+    </div>
+    <div class="card">
+      <h3>The Daily Stoic</h3>
+      <div class="meta">Ryan Holiday — one short page per day, 366 days</div>
+      <div class="seen">The easiest way in. Pairs with the Quiet Ten.</div>
+      <a class="btn ghost" href="https://amzn.to/45bLg8c" rel="nofollow sponsored">🎧 Listen on Audible</a>
+    </div>
+    <div class="card">
+      <h3>Letters from a Stoic</h3>
+      <div class="meta">Seneca — advice letters from Rome's sharpest mind</div>
+      <div class="seen">On stress, time, and not wasting either.</div>
+      <a class="btn ghost" href="https://amzn.to/44GAjeH" rel="nofollow sponsored">🎧 Listen on Audible</a>
+    </div>
+    <div class="card">
+      <h3>The Power of Now</h3>
+      <div class="meta">Eckhart Tolle — the modern meditation classic</div>
+      <div class="seen">For the overthinkers.</div>
+      <a class="btn ghost" href="https://amzn.to/4fjTfGp" rel="nofollow sponsored">🎧 Listen on Audible</a>
+    </div>
 
     <h2>Mind <span class="red">Fuel</span></h2>
     <div class="gear">
@@ -180,30 +214,6 @@
   </p>
 
 <script>
-  const BOOKS = [
-    {
-      title: "The Odyssey",
-      author: "Homer (c. 8th century BC)",
-      seen: "As seen in: the 10-year trip home",
-      link: "AMZN_LINK_HERE"
-    },
-    {
-      title: "The Tell-Tale Heart",
-      author: "Edgar Allan Poe (1843)",
-      seen: "As seen in: the heartbeat under the floorboards",
-      link: "AMZN_LINK_HERE"
-    },
-    // add each new story here: { title, author, seen, link }
-  ];
-
-  document.getElementById('books').innerHTML = BOOKS.map(b => `
-    <div class="card">
-      <h3>${b.title}</h3>
-      <div class="meta">${b.author}</div>
-      <div class="seen">${b.seen}</div>
-      <a class="btn ghost" href="${b.link}" rel="nofollow sponsored">🎧 Hear it free on Audible</a>
-    </div>`).join('');
-
   document.querySelectorAll('.tab').forEach(t => t.addEventListener('click', () => {
     document.querySelectorAll('.tab').forEach(x => x.classList.remove('active'));
     document.querySelectorAll('.section').forEach(x => x.classList.remove('active'));
